@@ -1,1 +1,2 @@
 this is first file 
+iserting data by using stash command 
